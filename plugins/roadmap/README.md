@@ -28,7 +28,6 @@ planned, `[x]` done.
 - `hooks/hooks.json` and `scripts/session_label.py`: on session start and on every
   prompt, a session that holds a claim gets a title such as
   `myrepo build F58 · f58t-02 Poll and slot`. Sessions without a claim are left alone.
-  The same script also prints a status line segment (see INSTALL.md).
 
 ## Requirements
 
@@ -45,5 +44,5 @@ claude plugin marketplace add ~/claude-plugins/roadmap-marketplace
 claude plugin install roadmap@roadmap-marketplace
 ```
 
-The full steps, the status line, moving from personal copies, updates and versioning: see
+The full steps, moving from personal copies, updates and versioning: see
 `INSTALL.md` at the root of the marketplace.

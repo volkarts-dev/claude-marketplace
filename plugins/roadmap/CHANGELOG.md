@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 (2026-11-30)
+
+- The status line segment is gone: `session_label.py` only sets session titles, has no
+  `statusline` mode and no longer keeps a copy in the plugin's data folder. Remove a
+  `statusLine` that calls it from `~/.claude/settings.json`.
+
 ## 1.0.0 (2026-11-30)
 
 - First plugin release, from the personal skills `roadmap-auto-build`,
