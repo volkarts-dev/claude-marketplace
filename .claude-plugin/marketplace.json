@@ -1,0 +1,16 @@
+{
+  "name": "roadmap-marketplace",
+  "owner": {
+    "name": "Daniel Volk"
+  },
+  "metadata": {
+    "description": "Roadmap-driven development for Claude Code: the roadmap plugin."
+  },
+  "plugins": [
+    {
+      "name": "roadmap",
+      "source": "./plugins/roadmap",
+      "description": "Roadmap-driven development: spec, plan and build the roadmap with task-builder subagents."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "roadmap",
+  "version": "1.0.0",
+  "description": "Roadmap-driven development: write the next spec and plan from a roadmap, then build its tasks with fresh task-builder subagents, several sessions at once, stopping at the checkpoints that need a human.",
+  "author": {
+    "name": "Daniel Volk"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["roadmap", "spec", "plan", "build", "subagents"],
+  "dependencies": ["agent-skills@addy-agent-skills"]
+}
